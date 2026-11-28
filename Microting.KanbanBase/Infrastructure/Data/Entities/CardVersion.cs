@@ -11,6 +11,7 @@ public class CardVersion : BaseEntity
     public int ColumnId { get; set; }
     public string Title { get; set; }
     public string? Description { get; set; }
+    public string? Resolution { get; set; }
     public int Position { get; set; }
     public CardType CardType { get; set; }
     public Priority Priority { get; set; }

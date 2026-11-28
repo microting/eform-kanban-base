@@ -12,6 +12,9 @@ public class Card : KanbanPnBase
     public virtual Column Column { get; set; }
     public string Title { get; set; } = string.Empty;
     public string? Description { get; set; }
+    /// <summary>The solution text (the CRM's "Løsning"; the CRM requires it before a ticket is Løst, Kanban only
+    /// stores it). Null when none was given.</summary>
+    public string? Resolution { get; set; }
     public int Position { get; set; }
     public CardType CardType { get; set; }
     public Priority Priority { get; set; }

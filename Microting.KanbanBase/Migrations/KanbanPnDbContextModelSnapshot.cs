@@ -670,6 +670,9 @@ namespace Microting.KanbanBase.Migrations
                     b.Property<int?>("Rating")
                         .HasColumnType("int");
 
+                    b.Property<string>("Resolution")
+                        .HasColumnType("longtext");
+
                     b.Property<string>("SentryIssueId")
                         .HasMaxLength(64)
                         .HasColumnType("varchar(64)");
@@ -2075,6 +2078,9 @@ namespace Microting.KanbanBase.Migrations
 
                     b.Property<int?>("Rating")
                         .HasColumnType("int");
+
+                    b.Property<string>("Resolution")
+                        .HasColumnType("longtext");
 
                     b.Property<string>("SentryIssueId")
                         .HasColumnType("longtext");
